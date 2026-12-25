@@ -5,7 +5,7 @@ on:
 
 jobs:
   prod-job:
-    runs-on: ububuntu-22.04  
+    runs-on: ubuntu-22.04
     steps:
       - name: Prod Step Execution
         run: echo "Execute of Prod Step completed successfully :)"
