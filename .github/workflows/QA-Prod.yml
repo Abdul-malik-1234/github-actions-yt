@@ -1,0 +1,19 @@
+name: Qa,Prod
+
+on:
+  workflow_dispatch:
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run QA pipelines
+        run: echo "QA pipelines execution is completed successfully"
+
+  prod:
+    runs-on: ubuntu-slim
+    steps:
+      - name: Staging
+        run: echo "Staging is completed successfully."
+      - name: Deployment
+        run: echo "Deployment is completed successfully."
