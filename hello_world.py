@@ -1,3 +1,4 @@
+# This is a simple hello world code
 def hello_world():
   print("Hello, World!")
 
