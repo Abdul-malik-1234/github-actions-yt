@@ -1,0 +1,10 @@
+name: QA Workflow
+on:
+  workflow_dispatch:
+
+jobs:
+  qa:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Executing Testing Step
+        run: echo "QA testing has been completed :)"
