@@ -1,0 +1,21 @@
+# The Linter will check if the syntax, format, indentation is correct
+
+name: Auto Linter
+
+on:
+  push:
+    paths: "*.py"
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      # This step checkouts the code
+      - name: Checkout/Clone Code
+        uses: actions/checkout@v7
+      # This step installs Ruff
+      - name: Instal Ruff
+        run: pip install ruff
+      # This step uses ruff to check the code
+      - name: Check Code
+        run: ruff check
